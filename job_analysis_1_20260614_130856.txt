@@ -1,0 +1,31 @@
+## SKILLS REQUIRED
+- Java
+- Spring Boot
+- REST API development
+- Microservices architecture
+- Git version control
+- Redis caching (plus)
+- Agile team experience
+
+## SKILL MATCH
+The candidate's skills match the job requirements in Java, Spring Boot, REST API development, Microservices architecture, and Git version control. The candidate also has experience with Redis, which is a plus. However, there is no explicit mention of experience working in Agile teams.
+
+## RESUME TIPS
+To improve the chances of getting selected, the candidate should highlight their experience with Java, Spring Boot, and REST API development. They should also emphasize their understanding and experience with Microservices architecture and Git version control. Additionally, mentioning any experience with Redis caching and highlighting their ability to work in Agile teams would be beneficial.
+
+## MATCH SCORE
+Match Score: 85%
+
+## COLD EMAIL
+Subject: Application for Backend Developer Position
+
+Dear Hiring Manager,
+
+I am writing to express my interest in the Backend Developer position at your company. With strong experience in Java and Spring Boot, I am confident in my ability to develop high-quality REST APIs and work with Microservices architecture. I am also proficient in Git version control and have experience with Redis caching.
+
+I would welcome the opportunity to discuss my application and how my skills align with your requirements. Please find my resume attached.
+
+Thank you for your time and consideration.
+
+Best regards,
+[Your Name]
